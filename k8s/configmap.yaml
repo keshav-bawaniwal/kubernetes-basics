@@ -1,0 +1,8 @@
+# The web page, kept outside the image so it can be changed without rebuilding
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: web-page
+data:
+  index.html: |
+    <h1>Hello from Kubernetes</h1>
